@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Agency - Transform Your Digital Presence</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+    </div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <section id="nav-bar">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <div class="logo-wrapper">
+                        <img src="images/demo-logo.png" alt="Logo">
+                        <span class="logo-text">Digital Agency</span>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="fas fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#top">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services">SERVICES</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about-us">ABOUT US</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#testimonials">TESTIMONIALS</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#footer">CONTACT</a>
+                        </li>
+                    </ul>
+                    <button class="btn btn-glow ms-lg-3" id="darkModeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <!-- Banner Section -->
+    <section id="banner">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 banner-content">
+                    <div class="badge-wrapper reveal-left">
+                        <span class="badge badge-pulse">🚀 Award Winning Agency</span>
+                    </div>
+                    <h1 class="promo-title reveal-up">Transform Your Digital Presence</h1>
+                    <p class="reveal-up delay-1">We craft stunning digital experiences that drive growth and engagement. Our team of experts delivers innovative solutions tailored to your business needs.</p>
+                    <div class="cta-wrapper reveal-up delay-2">
+                        <a href="#services" class="btn btn-primary btn-animated">
+                            <span>Get Started</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#" class="play-btn-wrapper" data-bs-toggle="modal" data-bs-target="#videoModal">
+                            <div class="play-btn-pulse">
+                                <img src="images/play.png" class="play-ptn" alt="Play">
+                            </div>
+                            <span>Watch Video</span>
+                        </a>
+                    </div>
+                    <div class="stats-wrapper reveal-up delay-3">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="500">0</span>+
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="150">0</span>+
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="10">0</span>+
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center banner-image-wrapper">
+                    <div class="floating-image reveal-right">
+                        <img src="images/home2.png" class="img-fluid" alt="Digital Agency">
+                        <div class="glow-effect"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="wave-wrapper">
+            <svg class="waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path class="wave-1" fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,165.3C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge reveal-up">Our Expertise</span>
+                <h1 class="title reveal-up">What We Do?</h1>
+                <p class="section-subtitle reveal-up">We provide comprehensive digital solutions to help your business thrive</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="service-card reveal-up">
+                        <div class="service-icon-wrapper">
+                            <div class="service-icon">
+                                <img src="images/service1.png" alt="Growth Marketing">
+                            </div>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <h4>Growth Marketing</h4>
+                        <p>Accelerate your business growth with data-driven marketing strategies. We analyze, optimize, and scale your campaigns for maximum ROI.</p>
+                        <a href="#" class="service-link">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card reveal-up delay-1">
+                        <div class="service-icon-wrapper">
+                            <div class="service-icon">
+                                <img src="images/service2.png" alt="Online Branding">
+                            </div>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <h4>Online Branding</h4>
+                        <p>Build a powerful brand identity that resonates with your audience. From logo design to brand strategy, we create lasting impressions.</p>
+                        <a href="#" class="service-link">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card reveal-up delay-2">
+                        <div class="service-icon-wrapper">
+                            <div class="service-icon">
+                                <img src="images/service3.png" alt="Animated Ads">
+                            </div>
+                            <div class="icon-bg"></div>
+                        </div>
+                        <h4>Animated Ads</h4>
+                        <p>Capture attention with stunning animated advertisements. Our creative team produces engaging motion graphics that convert viewers into customers.</p>
+                        <a href="#" class="service-link">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5 reveal-up">
+                <a href="#" class="btn btn-outline-primary btn-animated">
+                    <span>View All Services</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about-us">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge reveal-up">Why Us</span>
+                <h1 class="title reveal-up">Why Choose Us?</h1>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-md-6 about-content reveal-left">
+                    <p class="about-title">We're Different From Others</p>
+                    <p class="about-description">We believe in building lasting relationships with our clients through transparency, innovation, and exceptional results.</p>
+                    <ul class="feature-list">
+                        <li class="reveal-up">
+                            <div class="feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span>Transparent business practices with honest communication</span>
+                        </li>
+                        <li class="reveal-up delay-1">
+                            <div class="feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span>Cutting-edge technology and innovative solutions</span>
+                        </li>
+                        <li class="reveal-up delay-2">
+                            <div class="feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span>Dedicated support team available 24/7</span>
+                        </li>
+                        <li class="reveal-up delay-3">
+                            <div class="feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span>Proven track record of successful projects</span>
+                        </li>
+                        <li class="reveal-up delay-4">
+                            <div class="feature-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <span>Customized strategies tailored to your goals</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-animated mt-4 reveal-up delay-5">
+                        <span>Learn More About Us</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="col-md-6 about-image-wrapper reveal-right">
+                    <div class="about-image">
+                        <img src="images/network.png" class="img-fluid" alt="Network">
+                        <div class="floating-card card-1">
+                            <i class="fas fa-rocket"></i>
+                            <span>Fast Delivery</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Secure & Reliable</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge reveal-up">Testimonials</span>
+                <h1 class="title reveal-up">What Clients Say</h1>
+            </div>
+            <div class="testimonials-slider reveal-up">
+                <div class="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Working with this agency transformed our online presence completely. Their team delivered exceptional results beyond our expectations. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <img src="images/user1.jpg" alt="Aglina">
+                            <div class="author-info">
+                                <h5>Aglina</h5>
+                                <span>Co-founder at XYZ</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The creativity and professionalism of this team is unmatched. They took our brand to the next level with innovative strategies and stunning designs."</p>
+                        <div class="testimonial-author">
+                            <img src="images/user2.jpg" alt="John Doe">
+                            <div class="author-info">
+                                <h5>John Doe</h5>
+                                <span>Director at ABC Corp</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Outstanding service from start to finish. The attention to detail and commitment to excellence made all the difference in our project success."</p>
+                        <div class="testimonial-author">
+                            <img src="images/user1.jpg" alt="Sarah Smith">
+                            <div class="author-info">
+                                <h5>Sarah Smith</h5>
+                                <span>CEO at TechStart</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter">
+        <div class="container">
+            <div class="newsletter-wrapper reveal-up">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h3>Subscribe to Our Newsletter</h3>
+                        <p>Stay updated with the latest digital trends, tips, and exclusive offers.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <form class="newsletter-form" id="newsletterForm">
+                            <div class="input-group">
+                                <input type="email" class="form-control" placeholder="Enter your email" required>
+                                <button type="submit" class="btn btn-primary">
+                                    Subscribe <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section id="social-media">
+        <div class="container text-center">
+            <h2 class="reveal-up">Find Us On Social Media</h2>
+            <p class="reveal-up">Connect with us and join our community</p>
+            <div class="social-icons reveal-up">
+                <a href="#" class="social-icon facebook">
+                    <div class="icon-inner">
+                        <img src="images/facebook-icon.png" alt="Facebook">
+                    </div>
+                    <span class="tooltip">Facebook</span>
+                </a>
+                <a href="#" class="social-icon instagram">
+                    <div class="icon-inner">
+                        <img src="images/instagram-icon.png" alt="Instagram">
+                    </div>
+                    <span class="tooltip">Instagram</span>
+                </a>
+                <a href="#" class="social-icon twitter">
+                    <div class="icon-inner">
+                        <img src="images/twitter-icon.png" alt="Twitter">
+                    </div>
+                    <span class="tooltip">Twitter</span>
+                </a>
+                <a href="#" class="social-icon whatsapp">
+                    <div class="icon-inner">
+                        <img src="images/whatsapp-icon.png" alt="WhatsApp">
+                    </div>
+                    <span class="tooltip">WhatsApp</span>
+                </a>
+                <a href="#" class="social-icon linkedin">
+                    <div class="icon-inner">
+                        <img src="images/linkedin-icon.png" alt="LinkedIn">
+                    </div>
+                    <span class="tooltip">LinkedIn</span>
+                </a>
+                <a href="#" class="social-icon snapchat">
+                    <div class="icon-inner">
+                        <img src="images/snapchat-icon.png" alt="Snapchat">
+                    </div>
+                    <span class="tooltip">Snapchat</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <section id="footer">
+        <div class="footer-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#5f1782" fill-opacity="1" d="M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,181.3C960,181,1056,235,1152,234.7C1248,235,1344,181,1392,154.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 footer-box reveal-up">
+                    <div class="footer-logo">
+                        <img src="images/demo-logo.png" alt="Logo">
+                    </div>
+                    <p>We are a leading digital agency dedicated to transforming businesses through innovative digital solutions. Let's build something amazing together.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 footer-box reveal-up delay-1">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#top"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#about-us"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                        <li><a href="#footer"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 footer-box reveal-up delay-2">
+                    <h4>Contact Us</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>World Trade Center, Sana'a, Yemen</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+967 776 645 280</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>contact@digitalagency.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Fri: 9:00 AM - 6:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p>&copy; 2024 Digital Agency. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-end">
+                        <p>Designed with <i class="fas fa-heart pulse"></i> by Digital Agency</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Video Modal -->
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Watch Our Story</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Video" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/smooth-scroll.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
